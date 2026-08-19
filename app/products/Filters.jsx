@@ -33,26 +33,27 @@ export default function Filters() {
   // Category
   // -----------------------------
   const handleCategory = (value) => {
-    const params = new URLSearchParams(searchParams.toString());
+  const params = new URLSearchParams(searchParams.toString());
 
-    params.delete("category");
-    params.delete("subCategory");
+  params.delete("category");
+  params.delete("subCategory");
 
-    if (value === "men" || value === "women") {
-      params.set("category", value);
-    }
+  if (value === "men" || value === "women") {
+    params.set("category", value);
+  }
 
-    if (
-      value === "hoodies" ||
-      value === "jackets" ||
-      value === "tshirts" ||
-      value === "bottomwear"
-    ) {
-      params.set("subCategory", value);
-    }
+  if (
+    value === "hoodies" ||
+    value === "jackets" ||
+    value === "tshirts" ||
+    value === "oversized-tshirts" ||
+    value === "bottomwear"
+  ) {
+    params.set("subCategory", value);
+  }
 
-    router.push(`/products?${params.toString()}`);
-  };
+  router.push(`/products?${params.toString()}`);
+};
 
   // -----------------------------
   // Price
