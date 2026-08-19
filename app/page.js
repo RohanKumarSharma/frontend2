@@ -12,7 +12,7 @@ const collections = [
     title: "OVERSIZED T-SHIRTS",
     subtitle: "Relaxed silhouettes. Bold attitude.",
     image: "/images/home/oversized-tshirt.jpeg",
-    link: "/products?subCategory=tshirts",
+    link: "/products?subCategory=oversized-tshirts",
     position: "center",
   },
   {
