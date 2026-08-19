@@ -420,6 +420,8 @@ export default function CreateProductPage() {
                 >
                   <option value="tshirts">T-Shirts</option>
 
+                  <option value="oversized-tshirts">Oversized T-Shirt</option>
+
                   <option value="hoodies">Hoodies</option>
 
                   <option value="bottomwear">Bottomwear</option>
