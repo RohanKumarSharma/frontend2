@@ -227,6 +227,7 @@ export default function Filters() {
             <option value="men">Men</option>
             <option value="women">Women</option>
             <option value="tshirts">T-Shirts</option>
+            <option value="oversized-tshirts">Oversized T-Shirts</option>
             <option value="hoodies">Hoodies</option>
             <option value="jackets">Jackets</option>
             <option value="bottomwear">Bottomwear</option>
